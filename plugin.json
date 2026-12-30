@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "smallrun",
+  "version": "0.1.0",
+  "description": "Deploy the web apps you build with GitHub Copilot to SmallRun, then manage them: logs, rollbacks, backups, size and who can open them.",
+  "author": {
+    "name": "SmallRun",
+    "url": "https://www.smallrun.app"
+  },
+  "homepage": "https://www.smallrun.app",
+  "repository": "https://github.com/smallrun-app/copilot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "web-apps",
+    "internal-tools",
+    "mcp"
+  ]
+}
