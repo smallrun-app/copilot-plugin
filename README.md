@@ -5,8 +5,26 @@ address. Ask Copilot for an app, and it deploys the app to SmallRun from its
 files. SmallRun builds it, keeps its data across restarts, and signs visitors
 in, so the app needs no login code.
 
-This plugin adds the SmallRun MCP server, `https://api.smallrun.app/mcp`.
-With it the agent can:
+This plugin is made by SmallRun, a paid service with a free trial. It has two
+skills that work in your repository, and the SmallRun MCP server.
+
+## Skills
+
+- **`port-app-to-smallrun`** changes a project written for Vercel, Netlify,
+  Cloudflare, Lovable, Bolt or Replit so that it runs as one long-running
+  server. It lists the serverless functions, hosted stores and scheduled jobs
+  it finds, agrees on the changes with you, makes them, and checks the result
+  on your machine. Try: "Port this Vercel project to SmallRun."
+- **`replace-login-with-smallrun`** removes an app's own login and reads the
+  signed-in person from the request headers instead. It keeps the existing
+  users, their records and their roles, and the CSRF protection. Try: "Replace
+  this app's login with SmallRun's sign-in."
+
+Both change and test code locally first, and need no SmallRun account for that.
+
+## MCP server
+
+With the server, `https://api.smallrun.app/mcp`, the agent can:
 
 - deploy an app and follow its deployment;
 - read an app's status and logs, and roll it back;
@@ -18,12 +36,14 @@ With it the agent can:
 A new app is public: anyone with its address can open it. Ask for a private
 app, and only you and the people you invite get in.
 
-The plugin has no other parts: no skills, agents, commands or hooks.
+The plugin has no other parts: no agents, commands, hooks or scripts.
 
 ## Connect
 
-- **Copilot CLI:** run `copilot plugin install smallrun-app/copilot-plugin`,
-  then, in a session, `/mcp auth smallrun`.
+- **Copilot CLI:** run
+  `copilot plugin marketplace add smallrun-app/copilot-plugin` and
+  `copilot plugin install smallrun@smallrun`, then, in a session,
+  `/mcp auth smallrun`.
 - **Visual Studio Code:** run "Chat: Install Plugin from Source" from the
   Command Palette and enter `https://github.com/smallrun-app/copilot-plugin`.
   Then start the `smallrun` server and allow the sign-in.

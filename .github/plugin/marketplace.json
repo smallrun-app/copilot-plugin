@@ -1,0 +1,18 @@
+{
+  "name": "smallrun",
+  "owner": {
+    "name": "SmallRun",
+    "url": "https://www.smallrun.app"
+  },
+  "metadata": {
+    "description": "The SmallRun plugin for GitHub Copilot."
+  },
+  "plugins": [
+    {
+      "name": "smallrun",
+      "source": "./",
+      "description": "Port a serverless web project to one long-running server, replace an app's own login with SmallRun's sign-in, and deploy and manage the app on SmallRun.",
+      "version": "0.2.0"
+    }
+  ]
+}
